@@ -7,6 +7,8 @@ Lee este archivo y el [README.md](README.md) antes de tocar nada.
 
 Aplicación web **nueva** que estudia los precios de productos **equivalentes** entre marcas y **propone acercarlos**, sobre todo **subiendo los que están demasiado baratos**, para ganar más margen.
 
+El precio que se compara y se propone mover es el **PVP** (decidido el 2026-12-22).
+
 La aplicación **propone y el usuario decide**: nunca cambia un precio por su cuenta ni lo da por aprobado.
 
 ## 2. Idioma y tono

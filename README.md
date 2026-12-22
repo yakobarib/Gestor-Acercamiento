@@ -25,7 +25,7 @@ La app solo propone: ningún precio cambia sin que lo apruebe una persona.
 | Dato | Origen previsto |
 |---|---|
 | Equivalencias y litros | Gestor de Referencias (`Maestro Unificado/csv/cross_reference.csv`) |
-| Precios de venta y costes | **Por decidir** (p. ej. exportación del Gestor de Tarifas o de Skrit) |
+| **PVP** (el precio que se acerca) y costes | **Archivo por decidir** (p. ej. exportación del Gestor de Tarifas o de Skrit) |
 
 ## Confidencialidad
 
@@ -35,10 +35,14 @@ Este repositorio es **público**: aquí solo hay código y documentación. Preci
 
 Web en HTML + JavaScript, sin instalación, que lee los archivos en el propio navegador, como el Gestor de Tarifas. Así los precios no salen del equipo.
 
+## Decisiones
+
+- **2026-12-22:** el precio que se acerca es el **PVP**.
+
 ## Preguntas abiertas
 
-1. **Qué precio se acerca:** ¿PVP, precio neto de venta, precio por cliente o bonus?
-2. **De dónde salen precios y costes:** ¿qué archivo exporta hoy esos datos?
+1. **PVP:** ¿con o sin IVA?
+2. **De dónde salen precios y costes:** ¿qué archivo exporta hoy el PVP y el coste?
 3. **Referencia para subir:** ¿la media o mediana de las equivalentes, una marca de referencia, o un porcentaje por debajo de la más cara?
 4. **Posición de cada marca:** ¿alguna debe quedar siempre más barata o más cara (p. ej. AD Parts frente a Castrol o Shell)?
 5. **Límites:** ¿subida máxima por revisión, margen mínimo y redondeo?
