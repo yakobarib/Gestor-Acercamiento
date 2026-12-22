@@ -56,6 +56,10 @@ El usuario ha pedido que el repositorio se mantenga al día **con cada cambio**:
 
 ## 7. Cómo trabajar
 
+- El estilo lo marca el [Gestor de Branding](../Gestor%20Branding/AGENTS.md). `css/branding.css` es copia de su `dist/`: no se edita aquí.
+- La web se publica en GitHub Pages desde `main`: lo que se sube queda a la vista de cualquiera.
+- Con cada versión nueva, sube `VERSION` en `js/app.js`.
+
 - Antes de programar una función nueva, confirma las preguntas abiertas que le afecten.
 - Mantén la app sencilla, en línea con las otras del usuario.
 - Los cálculos de precios llevan pruebas con datos inventados.

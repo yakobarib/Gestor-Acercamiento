@@ -1,0 +1,74 @@
+/* GENERADO desde tokens.json — no editar a mano. Ejecuta: node build.mjs */
+:root, [data-theme="dark"] {
+  --bg: #0e0f11;
+  --surface: #16181c;
+  --surface2: #1e2128;
+  --border: #2a2d35;
+  --text: #e8eaf0;
+  --text-dim: #9aa1b2;
+  --text-faint: #6b7282;
+  --accent: #E20613;
+  --green: #4caf7d;
+  --blue: #5b8def;
+  --orange: #f59e0b;
+  --shadow-float: 0 4px 20px rgba(0,0,0,.35), 0 1px 3px rgba(0,0,0,.3);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-size-body: 13px;
+  --font-size-table: 12px;
+  --font-size-table-head: 10px;
+  --font-size-title: 19px;
+  --font-size-brand: 16px;
+  --sidebar-width: 236px;
+}
+[data-theme="light"] {
+  --bg: #F4F4F4;
+  --surface: #FFFFFF;
+  --surface2: #F4F4F4;
+  --border: #D8D8D8;
+  --text: #002D5A;
+  --text-dim: #4a5568;
+  --text-faint: #718096;
+  --accent: #E20613;
+  --green: #2e7d32;
+  --blue: #002D5A;
+  --orange: #b45309;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+}
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.btn { font: 600 var(--font-size-body) var(--font-family); padding: 8px 14px; border-radius: var(--radius-md); border: 1px solid var(--border); cursor: pointer; background: var(--surface2); color: var(--text); }
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-primary:hover { color: #fff; filter: brightness(1.1); }
+.input { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius-md); color: var(--text); padding: 8px 10px; font: inherit; }
+.input:focus { outline: none; border-color: var(--accent); }
+
+/* Componentes comunes (se concatenan en dist/branding.css). Usa solo variables de tokens.json */
+.sidebar { width: var(--sidebar-width); box-sizing: border-box; padding: 18px 14px; display: flex; flex-direction: column; gap: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-float); }
+.brand-name { font-size: var(--font-size-brand); font-weight: 800; line-height: 1.1; }
+.brand-sub { font-size: 10px; text-transform: uppercase; letter-spacing: .6px; color: var(--text-faint); margin-top: 2px; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.menu { display: flex; flex-direction: column; gap: 2px; }
+.menu-item { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-md); font-size: var(--font-size-body); font-weight: 600; color: var(--text-dim); cursor: pointer; border: 0; background: none; text-align: left; font-family: inherit; }
+.menu-item:hover { background: var(--surface2); }
+.menu-item.active { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.menu-item svg, .icon-btn svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.badge { margin-left: auto; font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: var(--surface2); border: 1px solid var(--border); }
+.sidebar-foot { margin-top: auto; font-size: 10px; color: var(--text-faint); display: flex; justify-content: space-between; align-items: center; }
+.version { font-size: 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1px 6px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.header-title { font-size: var(--font-size-title); font-weight: 700; margin: 0; }
+.header-actions { display: flex; align-items: center; gap: 8px; }
+.icon-btn { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-md); background: var(--surface2); border: 1px solid var(--border); color: var(--text-dim); cursor: pointer; }
+.icon-btn:hover { color: var(--accent); }
+.table { width: 100%; border-collapse: collapse; }
+.table th { font-size: var(--font-size-table-head); text-transform: uppercase; letter-spacing: .8px; text-align: left; background: var(--surface2); padding: 8px; color: var(--text-faint); }
+.table td { font-size: var(--font-size-table); padding: 8px; border-top: 1px solid var(--border); }

@@ -2,7 +2,8 @@
 
 Aplicación web para **acercar los precios de productos equivalentes entre marcas** y ganar más margen en los que están demasiado baratos.
 
-> Estado (2026-12-22): **proyecto recién creado. Todavía no hay aplicación**, solo la documentación.
+> Estado (2026-12-22): **v0.1.0, solo la portada**. Todavía no carga datos ni calcula propuestas.
+> Web: https://yakobarib.github.io/Gestor-Acercamiento/
 > Instrucciones para agentes IA: [AGENTS.md](AGENTS.md). Historial: [CHANGELOG.md](CHANGELOG.md).
 
 ## El problema
@@ -31,9 +32,16 @@ La app solo propone: ningún precio cambia sin que lo apruebe una persona.
 
 Este repositorio es **público**: aquí solo hay código y documentación. Precios, costes, tarifas y resultados se quedan en el equipo (`datos/` y `salidas/`, excluidas de git).
 
-## Planteamiento técnico (propuesto, sin confirmar)
+## Planteamiento técnico
 
-Web en HTML + JavaScript, sin instalación, que lee los archivos en el propio navegador, como el Gestor de Tarifas. Así los precios no salen del equipo.
+Web en HTML + JavaScript sin instalación, publicada en GitHub Pages desde la rama `main`. Cuando cargue datos, los leerá en el propio navegador para que los precios no salgan del equipo.
+
+| Archivo | Qué es |
+|---|---|
+| `index.html` | La página |
+| `css/branding.css` | Copia del Gestor de Branding (`dist/branding.css`). **No editar aquí** |
+| `css/app.css` | Estilos propios |
+| `js/app.js` | Menú, tema, diálogos y número de versión |
 
 ## Decisiones
 

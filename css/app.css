@@ -1,0 +1,36 @@
+/* Estilos propios. Colores y medidas salen de branding.css (no editar aquel a mano). */
+*{box-sizing:border-box}
+body{display:flex;gap:16px;padding:12px;min-height:100vh}
+.sidebar{position:sticky;top:12px;height:calc(100vh - 24px);flex-shrink:0;overflow-y:auto}
+.brand{height:36px;padding:0 4px}
+.brand-logo{width:42px;height:26.5px;flex-shrink:0}
+.ad-logo-letters{fill:#002D5A}
+[data-theme="dark"] .ad-logo-letters{fill:#FFFFFF}
+.brand-name{letter-spacing:-.5px}
+.brand-sub{font-size:9px;letter-spacing:0;white-space:nowrap}
+.sidebar-footer{margin-top:auto;padding-top:14px;border-top:1px solid var(--border);text-align:center;font-size:10px;color:var(--text-dim);line-height:1.6}
+.sidebar-footer p{margin:0}
+.sidebar-footer .version{display:inline-block;margin-top:6px}
+.main{flex:1;min-width:0;max-width:1200px;margin:0 auto}
+.header{padding:8px 6px 18px}
+.icon-btn{box-shadow:var(--shadow-float)}
+.view[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:12px}
+.card{padding:16px}
+.card h3{margin:0 0 6px;font-size:var(--font-size-body)}
+.card p{margin:0;color:var(--text-dim);line-height:1.5}
+.kpi{font-size:var(--font-size-title);font-weight:700;margin-top:4px}
+.label{font-size:var(--font-size-table-head);text-transform:uppercase;letter-spacing:.8px;color:var(--text-faint)}
+.table-wrap{overflow-x:auto;margin-top:12px}
+.num{text-align:right !important;font-variant-numeric:tabular-nums}
+.up{color:var(--green);font-weight:700}
+.tag{display:inline-block;font-size:10px;font-weight:700;padding:1px 7px;border:1px solid var(--orange);color:var(--orange);border-radius:999px}
+dialog{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-float);max-width:420px;padding:20px}
+dialog h3{margin:0 0 8px}
+dialog p{color:var(--text-dim);line-height:1.5}
+@media (max-width:720px){
+  body{flex-direction:column}
+  .sidebar{position:static;width:100%;height:auto}
+  .menu{flex-direction:row;overflow-x:auto}
+  .sidebar-footer{display:none}
+}
