@@ -1,0 +1,15 @@
+# Repositorio PUBLICO: los datos comerciales no se suben
+datos/
+salidas/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pdf
+!ejemplos/**
+
+# Temporales y ajustes locales
+~$*
+.~lock.*
+.claude/settings.local.json
+__pycache__/

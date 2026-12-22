@@ -1,0 +1,48 @@
+# Gestor de Acercamientos
+
+Aplicación web para **acercar los precios de productos equivalentes entre marcas** y ganar más margen en los que están demasiado baratos.
+
+> Estado (2026-12-22): **proyecto recién creado. Todavía no hay aplicación**, solo la documentación.
+> Instrucciones para agentes IA: [AGENTS.md](AGENTS.md). Historial: [CHANGELOG.md](CHANGELOG.md).
+
+## El problema
+
+Se trabaja el mismo producto en varias marcas (referencias equivalentes) y los precios varían mucho entre ellas. Los que quedan muy por debajo del resto dejan de ganar dinero.
+
+## Qué hará la app (propuesta inicial)
+
+1. **Cargar** las equivalencias y los precios (y costes, si se quiere ver margen).
+2. **Agrupar** cada producto con sus equivalentes y compararlos por precio por litro (kilo en grasas).
+3. **Detectar** los demasiado baratos y ordenarlos por lo que más conviene revisar.
+4. **Proponer** un precio nuevo para cada uno, explicando el motivo.
+5. **Decidir**: aceptar, ajustar o descartar cada propuesta.
+6. **Exportar** los cambios aceptados a Excel (formato por definir, p. ej. para Skrit).
+
+La app solo propone: ningún precio cambia sin que lo apruebe una persona.
+
+## De dónde salen los datos
+
+| Dato | Origen previsto |
+|---|---|
+| Equivalencias y litros | Gestor de Referencias (`Maestro Unificado/csv/cross_reference.csv`) |
+| Precios de venta y costes | **Por decidir** (p. ej. exportación del Gestor de Tarifas o de Skrit) |
+
+## Confidencialidad
+
+Este repositorio es **público**: aquí solo hay código y documentación. Precios, costes, tarifas y resultados se quedan en el equipo (`datos/` y `salidas/`, excluidas de git).
+
+## Planteamiento técnico (propuesto, sin confirmar)
+
+Web en HTML + JavaScript, sin instalación, que lee los archivos en el propio navegador, como el Gestor de Tarifas. Así los precios no salen del equipo.
+
+## Preguntas abiertas
+
+1. **Qué precio se acerca:** ¿PVP, precio neto de venta, precio por cliente o bonus?
+2. **De dónde salen precios y costes:** ¿qué archivo exporta hoy esos datos?
+3. **Referencia para subir:** ¿la media o mediana de las equivalentes, una marca de referencia, o un porcentaje por debajo de la más cara?
+4. **Posición de cada marca:** ¿alguna debe quedar siempre más barata o más cara (p. ej. AD Parts frente a Castrol o Shell)?
+5. **Límites:** ¿subida máxima por revisión, margen mínimo y redondeo?
+6. **Alcance:** ¿solo lubricantes o también otros productos? ¿Qué gamas y marcas primero?
+7. **Ventas:** ¿se quiere estimar el dinero extra con las unidades vendidas?
+8. **Uso:** ¿solo en el equipo del usuario o compartida con más personas?
+9. **Relación con el Gestor de Tarifas:** ya compara precios entre marcas; ¿los cambios aceptados deben volver allí?
