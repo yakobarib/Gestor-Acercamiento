@@ -51,13 +51,13 @@ El usuario ha pedido que el repositorio se mantenga al día **con cada cambio**:
 
 1. Actualiza `README.md` si cambia qué hace la app o cómo se usa, y este archivo si cambia una regla.
 2. Añade una línea en [CHANGELOG.md](CHANGELOG.md) con fecha `AAAA-MM-DD`.
-3. Commit pequeño y descriptivo en español, y **push a `origin main`** sin esperar a que se pida.
+3. Commit pequeño y descriptivo en español, y **push a `origin main` y a `gh-pages`** (`git push origin main main:gh-pages`) sin esperar a que se pida.
 4. Pide confirmación para `push --force`, `reset --hard`, reescribir historial o borrar archivos.
 
 ## 7. Cómo trabajar
 
 - El estilo lo marca el [Gestor de Branding](../Gestor%20Branding/AGENTS.md). `css/branding.css` es copia de su `dist/`: no se edita aquí.
-- La web se publica en GitHub Pages desde `main`: lo que se sube queda a la vista de cualquiera.
+- La web se publica en GitHub Pages desde la rama `gh-pages`, que es siempre igual a `main` (no se trabaja en ella): lo que se sube queda a la vista de cualquiera.
 - Con cada versión nueva, sube `VERSION` en `js/app.js`.
 
 - Antes de programar una función nueva, confirma las preguntas abiertas que le afecten.

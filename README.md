@@ -34,7 +34,7 @@ Este repositorio es **público**: aquí solo hay código y documentación. Preci
 
 ## Planteamiento técnico
 
-Web en HTML + JavaScript sin instalación, publicada en GitHub Pages desde la rama `main`. Cuando cargue datos, los leerá en el propio navegador para que los precios no salgan del equipo.
+Web en HTML + JavaScript sin instalación, publicada en GitHub Pages desde la rama `gh-pages` (copia de `main`; se actualiza con `git push origin main main:gh-pages`). Cuando cargue datos, los leerá en el propio navegador para que los precios no salgan del equipo.
 
 | Archivo | Qué es |
 |---|---|
